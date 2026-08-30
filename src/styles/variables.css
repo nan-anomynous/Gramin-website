@@ -1,0 +1,7 @@
+:root{
+ --bg:#f7f8f3;--surface:#fff;--text:#1d2a20;--text-muted:#68736b;
+ --primary:#2f6b3b;--primary-dark:#1f4e2a;--border:#dfe5dc;
+ --shadow-sm:0 8px 24px rgba(20,40,24,.08);
+ --shadow-lg:0 20px 60px rgba(20,40,24,.16);
+ --container:1180px;
+}

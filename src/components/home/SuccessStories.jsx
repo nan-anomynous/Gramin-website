@@ -1,0 +1,3 @@
+import SectionHeading from "../common/SectionHeading";
+import { stories } from "../../data/stories";
+export default function SuccessStories(){return <section id="stories" className="section soft-section"><div className="container"><SectionHeading eyebrow="बदलाव की कहानियां" title="जब विकास लोगों तक पहुँचता है" description="काल्पनिक लेकिन संभावनाओं से प्रेरित कुछ demo success stories।"/><div className="story-grid">{stories.map(s=><article className="story-card" key={s.id}><div className="story-avatar">{s.emoji}</div><span>{s.category}</span><h3>{s.title}</h3><p>{s.text}</p><a href="#contact">पूरी कहानी →</a></article>)}</div></div></section>}

@@ -1,0 +1,3 @@
+import SectionHeading from "../common/SectionHeading";
+import { focusAreas } from "../../data/focusAreas";
+export default function FocusAreas(){return <section id="focus-areas" className="section soft-section"><div className="container"><SectionHeading eyebrow="हमारा फोकस" title="विकास के पाँच प्रमुख क्षेत्र" description="समग्र विकास के लिए हर क्षेत्र में एक साथ आगे बढ़ने की सोच।"/><div className="focus-grid">{focusAreas.map(({id,icon:Icon,title,text})=><article className="focus-card" key={id}><div className="icon-box"><Icon/></div><h3>{title}</h3><p>{text}</p><a href="#contact">अधिक जानें →</a></article>)}</div></div></section>}

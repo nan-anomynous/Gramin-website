@@ -1,0 +1,3 @@
+import SectionHeading from "../common/SectionHeading";
+import { schemes } from "../../data/schemes";
+export default function Schemes(){return <section id="schemes" className="section soft-section"><div className="container"><SectionHeading eyebrow="जन-जन तक विकास" title="हमारी प्रमुख योजनाएं" description="विभिन्न जरूरतों के लिए केंद्रित, सरल और नागरिक-केंद्रित पहल।"/><div className="scheme-grid">{schemes.map(({id,icon:Icon,title,text,tags})=><article className="scheme-card" key={id}><div className="icon-box"><Icon/></div><h3>{title}</h3><p>{text}</p><div className="tags">{tags.map(tag=><span key={tag}>{tag}</span>)}</div><a href="#contact">योजना देखें →</a></article>)}</div></div></section>}
